@@ -1,0 +1,42 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.34.0
+SQLAlchemy>=2.0.36
+psycopg2-binary>=2.9.10
+python-dotenv>=1.0.1
+email-validator>=2.0.0
+passlib[argon2]>=1.7.4
+argon2-cffi>=23.1.0
+PyJWT>=2.10.0
+python-multipart>=0.0.20
+alembic>=1.14.0
+numpy>=1.26.0
+sentence-transformers>=3.0.0
+torch>=2.2.0
+openai>=1.40.0
+google-generativeai>=0.8.0
+openpyxl>=3.1.0
+pydantic>=2.0.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+langgraph>=0.2.0
+langchain-openai>=0.2.0
+langchain-google-genai>=2.0.0
+langchain-ollama>=0.2.0
+rank-bm25>=0.2.2
+chromadb
+langchain-chroma
+
+PyMuPDF>=1.24.0
+pgvector>=0.3.6
+langchain-community>=0.3.0
+
+# What is the hostel fee for B.Tech students?
+# How many departments does IIT Delhi have?
+# What is the eligibility for M.Tech admission?
+# What scholarships are available for SC/ST students?
+# What is the tuition fee for the first semester?
+# What documents are required during reporting?
+# What are the hostel regulations?
+# Is medical insurance compulsory?
+# What is the refund policy?
+# What are the mess charges?
