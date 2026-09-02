@@ -1,34 +1,107 @@
-fastapi>=0.115.0
-uvicorn[standard]>=0.34.0
-SQLAlchemy>=2.0.36
-psycopg2-binary>=2.9.10
-python-dotenv>=1.0.1
-email-validator>=2.0.0
-passlib[argon2]>=1.7.4
-argon2-cffi>=23.1.0
-PyJWT>=2.10.0
-python-multipart>=0.0.20
-alembic>=1.14.0
-numpy>=1.26.0
-sentence-transformers>=3.0.0
-torch>=2.2.0
-openai>=1.40.0
-google-generativeai>=0.8.0
-openpyxl>=3.1.0
-pydantic>=2.0.0
-langchain>=0.3.0
-langchain-core>=0.3.0
-langgraph>=0.2.0
-langchain-openai>=0.2.0
-langchain-google-genai>=2.0.0
-langchain-ollama>=0.2.0
-rank-bm25>=0.2.2
-chromadb
-langchain-chroma
+# --- Web framework / API ---
+fastapi==0.136.1
+starlette==1.0.0
+uvicorn==0.46.0
+pydantic==2.12.4
+pydantic-core==2.41.5
+pydantic-settings==2.12.0
+python-multipart==0.0.28
+anyio==4.10.0
+h11==0.16.0
+httpcore==1.0.9
+httpx==0.28.1
+sniffio==1.3.1
 
-PyMuPDF>=1.24.0
-pgvector>=0.3.6
-langchain-community>=0.3.0
+# --- Database / ORM ---
+sqlalchemy==2.0.49
+alembic==1.18.4
+psycopg2-binary==2.9.12
+pymysql==1.2.0
+greenlet==3.5.0
+
+# --- Auth / security ---
+python-jose==3.5.0
+passlib==1.7.4
+bcrypt==5.0.0
+pyjwt==2.10.1
+ecdsa==0.19.2
+pyasn1==0.6.3
+rsa==4.9.1
+email-validator==2.3.0
+
+# --- Config / utils ---
+python-dotenv==1.2.1
+requests==2.32.5
+urllib3==2.6.3
+idna==3.11
+charset-normalizer==3.4.4
+rich==14.2.0
+typer==0.20.0
+tqdm==4.67.3
+pyyaml==6.0.3
+packaging==25.0
+filelock==3.29.1
+typing-extensions==4.15.0
+
+# --- Data / ML stack (embeddings, vector work, RAG pipeline) ---
+numpy==2.4.4
+pandas==3.0.2
+scipy==1.17.1
+scikit-learn==1.8.0
+scikit-image==0.26.0
+joblib==1.5.3
+threadpoolctl==3.6.0
+networkx==3.6.1
+sympy==1.14.0
+mpmath==1.3.0
+
+# --- Torch (embeddings / local models) ---
+torch==2.12.0
+torchvision==0.27.0
+
+# --- Document / PDF / OCR processing (RAG ingestion) ---
+pymupdf==1.27.2.3
+pytesseract==0.3.13
+easyocr==1.7.2
+opencv-python-headless==4.13.0.92
+pillow==12.2.0
+imageio==2.37.3
+tifffile==2026.6.1
+pyclipper==1.4.0
+python-bidi==0.6.10
+openpyxl==3.1.5
+et-xmlfile==2.0.0
+lazy-loader==0.5
+
+# --- Plotting (if you visualize embeddings/eval results) ---
+matplotlib==3.10.9
+seaborn==0.13.2
+fonttools==4.62.1
+contourpy==1.3.3
+cycler==0.12.1
+kiwisolver==1.5.0
+pyparsing==3.3.2
+shapely==2.1.2
+
+# --- Templating (if serving HTML) ---
+jinja2==3.1.6
+markupsafe==3.0.3
+
+# --- Testing ---
+pytest==9.0.3
+pytest-asyncio==1.4.0
+
+# --- Misc small deps pulled in by the above ---
+six==1.17.0
+python-dateutil==2.9.0.post0
+mako==1.3.12
+markdown-it-py==4.0.0
+mdurl==0.1.2
+pygments==2.19.2
+dnspython==2.8.0
+fsspec==2026.4.0
+ninja==1.13.0
+psutil==7.0.0
 
 # What is the hostel fee for B.Tech students?
 # How many departments does IIT Delhi have?
